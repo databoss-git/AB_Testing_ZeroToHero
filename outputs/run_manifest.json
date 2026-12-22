@@ -1,0 +1,43 @@
+{
+  "generated_at_utc": "2026-12-22T16:56:46.884985+00:00",
+  "project": "Northvale Home one-page checkout A/B test",
+  "analysis_source": "notebooks/checkout_ab_test.py",
+  "analysis_source_sha256": "9a6c2dc453273c4cef81527caf00a6d22c8390489cb98b3835ce9718d1080f5c",
+  "analysis_modules": {
+    "src/abtools.py": "d3dc83911ec3cd2305077b3738b16724f1969e8f6b396a090c1ce039ccc5fe40",
+    "src/data_validation.py": "634980ea88379d033c7013c849f8afa28633a4639cf2cf626698ba287415c691",
+    "src/make_memo.py": "f23aeff5b99ed3d6e6323db14fc813b248b6758dcf7e41f830affbcf53749f41"
+  },
+  "input_files": {
+    "data/experiment_checkout_starts.csv": "da0f4ceece93856d499ff7831d15979d7f6de00ca9416e1c534996f0dca9cec0",
+    "data/experiment_orders.csv": "89f6a1227edb1809f67d04b1abd8b9d756d2291928d2889fb3ee68c636ec2500",
+    "data/history_checkout_starts.csv": "f8835dfe3c07b4df808c047b1df13a60c98dd0a1a4be8b9ce89974d2f9660054",
+    "data/history_orders.csv": "bdea10165a676f86c853bd247694206e4ec1a115ea5d37572cbc0fa233d013a3"
+  },
+  "runtime": {
+    "python": "3.13.18",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "matplotlib": "3.11.2"
+  },
+  "row_counts": {
+    "history_starters": 75756,
+    "history_orders": 35755,
+    "experiment_starters": 36419,
+    "experiment_orders": 17685
+  },
+  "fact_count": 254,
+  "chart_count": 6,
+  "chart_files": {
+    "01_conversion.png": "de1760538fc606c962a469c7b98180a8a592eb17dbe74a69575de1a64a739471",
+    "02_desktop_allocation_srm.png": "f46e3b6a822fd069c1f78a5816a86b4192c9fb83434a8664dc8e9d92bcf3705c",
+    "03_aa_peeking_false_win.png": "151629b4fca8c36067bc72e431aae7e285084db5ca61a10affb342d33cfdc8b2",
+    "04_payment_failure.png": "faa4bb88ac09f6949b01806179ff6b77095a8ecaac7dfb7b3c6121c8b6091214",
+    "05_buyer_revenue_distribution.png": "53111fbdac14dc1f7dd0317a1df190a686de381258a1edad26000fcd138973ea",
+    "06_capped_rpv_bootstrap.png": "79675fb67059f4e1ac73e0a3aeaf2f8480c9670603b2ef1ebf32c7cb6c3cd058"
+  },
+  "random_seeds": {
+    "bootstrap": 7,
+    "aa_simulation": 11
+  }
+}

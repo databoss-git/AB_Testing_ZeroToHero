@@ -1,0 +1,23 @@
+{
+  "artifact_status": "retrospective documentation of simulated design assumptions; not evidence of a pre-launch preregistration",
+  "primary_metric": "checkout completion rate (orders / checkout starters, per user)",
+  "revenue_guardrail": "capped revenue per checkout starter; per device, the 95% CI lower bound of treatment-control difference must exceed -3% of control RPV",
+  "diagnostic_metrics": [
+    "average order value among buyers",
+    "share of checkout starters with >=1 payment failure (payment_failures >= 1)"
+  ],
+  "payment_failure_threshold": "not specified; report estimates and confidence intervals without retrospective pass/fail classification",
+  "alpha": 0.05,
+  "power": 0.8,
+  "mde_abs": 0.02,
+  "duration": "14 days, 2026-10-27 to 2026-11-09, no early stopping",
+  "segments_declared": [
+    "device"
+  ],
+  "allocation": {
+    "desktop": "50/50 all days",
+    "mobile": "10% treatment days 1-7, 50% days 8-14"
+  },
+  "revenue_cap": "per-starter revenue capped at 735.02 (99.5th percentile of historical buyer revenue)",
+  "srm_alert": "chi-square p < 0.001 against the planned allocation"
+}
