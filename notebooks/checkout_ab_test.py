@@ -450,7 +450,7 @@ CHARTS["revenue_buyers_hist"] = dict(
         [
             x.tolist()
             for x in np.histogram(
-                exp.loc[exp.converted == 1, "revenue"].clip(upper=1500),
+                exp.loc[exp.converted == 1, "revenue_capped"],
                 bins=60,
             )
         ],
